@@ -1,7 +1,7 @@
 "use server";
 
 import { createClient } from "./server";
-import type { ProfileDraft } from "./types";
+import type { ProfileDraft } from "../../features/profile/types";
 
 export async function saveProfileToServer(draft: ProfileDraft, userId: string) {
   const supabase = await createClient();
