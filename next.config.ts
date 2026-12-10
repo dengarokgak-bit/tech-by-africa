@@ -11,10 +11,6 @@ const nextConfig: NextConfig = {
         as: "*.css",
       },
     },
-    experimental: {
-      // Exclude Deno edge functions from the build
-      externalDir: "./.next/externals",
-    },
   },
 };
 
