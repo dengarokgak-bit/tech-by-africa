@@ -1,0 +1,86 @@
+import type { Topic } from "../types";
+
+export const softwareDevelopment: Topic = {
+  slug: "software-development",
+  title: "Software Development",
+  icon: "⌘",
+  summary:
+    "The craft of building the apps, websites, games and systems that run modern life, and one of the most open doors into African tech.",
+  whatIs: [
+    "Software development is the work of designing, writing, testing and maintaining the programs that run on computers, phones, game consoles and the servers behind the internet. Every app you tap, from a mobile money menu to a school website, was built by people writing instructions a computer can follow.",
+    "A program is a list of precise instructions. Developers write them in programming languages such as JavaScript, Python or Kotlin, test them, fix mistakes (called bugs) and improve them over time. Real products are built by teams over months or years, but every developer starts with one small program that works.",
+  ],
+  analogy:
+    "Think of building a house. Someone plans the rooms (design), someone builds (coding), someone inspects (testing), and the house needs repairs and upgrades for years (maintenance). Software follows the same cycle, and you can start by building a very small house.",
+  terms: [
+    { term: "Frontend", meaning: "The part users see and tap: pages, buttons, forms and layouts." },
+    { term: "Backend", meaning: "The hidden part that stores data and applies rules, like checking a password or recording a payment." },
+    { term: "API", meaning: "A doorway that lets one program ask another for data or actions." },
+    { term: "Bug", meaning: "A mistake that makes software behave wrongly. Finding and fixing bugs is a normal part of the job." },
+    { term: "Git", meaning: "A tool that records every change to code, so teams can work together and undo mistakes." },
+    { term: "Framework", meaning: "Ready-made building blocks, such as React or Django, that speed up common work." },
+  ],
+  history: [
+    { year: "1843", title: "The first program on paper", text: "Ada Lovelace published notes on Charles Babbage's proposed Analytical Engine, including a step-by-step method for calculating a mathematical sequence. Many historians regard it as the first published computer program, written for a machine that was never fully built." },
+    { year: "1940s", title: "Programming by rewiring", text: "The first electronic computers, such as ENIAC, were programmed by moving cables and setting switches. It was slow, painstaking work, and the ENIAC programming team was made up of women." },
+    { year: "1950s", title: "Languages people can read", text: "Grace Hopper built one of the first compilers in 1952, which translated human-readable instructions into machine code. FORTRAN (1957) and COBOL (1959) followed. COBOL is still running in many banks today." },
+    { year: "1968", title: "Software becomes engineering", text: "As programs grew large and often failed, a NATO conference in 1968 popularised the phrase 'software engineering', treating the work as a discipline with methods rather than a lucky craft." },
+    { year: "1970s", title: "C and Unix", text: "Dennis Ritchie created the C language at Bell Labs in the early 1970s, alongside the Unix operating system. Ideas from both still sit underneath much of today's software." },
+    { year: "1989 to 1991", title: "The web, Linux and Python", text: "Tim Berners-Lee proposed the World Wide Web in 1989, and it opened to the public in the early 1990s. In 1991, Linus Torvalds released Linux and Guido van Rossum released Python. All three were shared widely and built on by thousands of people." },
+    { year: "1995", title: "Java and JavaScript", text: "Both languages appeared in 1995. JavaScript was created at Netscape in about ten days, according to its creator Brendan Eich, and became the language of the web browser." },
+    { year: "2001", title: "The Agile Manifesto", text: "A group of developers wrote down a simpler way to work: build in small steps, deliver working software often and learn from feedback. Most modern teams work this way." },
+    { year: "2006 to 2008", title: "Cloud and smartphones", text: "Amazon launched its cloud services in 2006, the iPhone arrived in 2007, and the first Android phone and GitHub followed in 2008. Anyone could now rent computing power and reach billions of phones." },
+    { year: "Today", title: "AI-assisted coding", text: "AI tools can suggest code, but developers still decide what to build, check the results and take responsibility for them. Understanding the fundamentals matters more now, not less." },
+  ],
+  build: [
+    { title: "Websites and web apps", text: "Online shops, news sites, booking tools, dashboards and learning platforms that work in any browser." },
+    { title: "Mobile apps", text: "Apps for Android and iPhone: mobile money, delivery, farming advice, health records and education." },
+    { title: "Games", text: "From simple Android games to rich 3D worlds, built with engines such as Unity and Godot." },
+    { title: "Business systems", text: "Inventory, payroll, school records, clinic bookings and accounting tools that help organisations run." },
+    { title: "Payments and fintech", text: "Software that moves money safely: wallets, transfers, card payments and lending apps." },
+    { title: "Automation", text: "Small programs that do boring work for you, like sorting files, sending reports or collecting prices." },
+    { title: "Devices and IoT", text: "Code for sensors, smart meters, solar monitors and farm equipment." },
+    { title: "Tools and open source", text: "Libraries and tools other developers use. Sharing code publicly is a great way to be noticed." },
+  ],
+  careers: [
+    { title: "Frontend developer", does: "Builds the part of websites and apps people see and tap: layouts, forms, buttons and animations.", skills: ["HTML", "CSS", "JavaScript", "React", "Accessibility"] },
+    { title: "Backend developer", does: "Builds the hidden engine: servers, databases, APIs and rules like logins and payments.", skills: ["Node.js", "Python", "SQL", "APIs"] },
+    { title: "Full-stack developer", does: "Works on both sides. A good fit for startups and freelancers, because one person can ship a whole product.", skills: ["React", "Node.js", "Databases", "Git"] },
+    { title: "Mobile developer", does: "Builds apps for Android and iOS, often for mobile money, delivery, education and health.", skills: ["Kotlin", "Flutter", "Swift", "React Native"] },
+    { title: "Game developer", does: "Designs and builds games, from simple mobile games to large 3D worlds.", skills: ["Unity", "C#", "Godot", "Game design"] },
+    { title: "DevOps or cloud engineer", does: "Keeps software running: automates releases, watches servers and keeps downtime and costs low.", skills: ["Linux", "Docker", "CI/CD", "Cloud platforms"] },
+    { title: "QA or test engineer", does: "Finds problems before users do, by writing automated tests and checking software carefully.", skills: ["Testing tools", "Scripting", "Attention to detail"] },
+    { title: "Security engineer", does: "Protects software and data from attackers and fixes weaknesses before they are abused.", skills: ["Networking", "Secure coding", "Linux"] },
+  ],
+  careerNote:
+    "Most developers start as juniors, grow into mid-level and senior roles, then lead teams, design systems or start their own company. Many also freelance or work remotely for companies in other countries, which makes a strong portfolio valuable. Pay varies widely by country, role and experience, so check current local figures before planning around any number.",
+  projects: [
+    { level: "Beginner", title: "Personal portfolio page", text: "A one-page site about you with your photo, skills and contact links. Your first thing to show the world.", skills: ["HTML", "CSS"] },
+    { level: "Beginner", title: "Bill splitter", text: "Enter a total and the number of people, and get each person's share. Small, useful and a great first program.", skills: ["JavaScript"] },
+    { level: "Beginner", title: "To-do list that remembers", text: "Add, tick off and delete tasks, saved in the browser so they are still there tomorrow.", skills: ["JavaScript", "Browser storage"] },
+    { level: "Intermediate", title: "Shop inventory tracker", text: "Record stock and sales, and flag items that are running low. A tool a real shop could use.", skills: ["React", "Database"] },
+    { level: "Intermediate", title: "Android expense tracker", text: "Log daily spending by category and see where the money goes, with a simple chart.", skills: ["Kotlin", "Android"] },
+    { level: "Intermediate", title: "Appointment booking", text: "Let customers pick a free time slot at a salon or clinic, and stop two people booking the same slot.", skills: ["Backend", "SQL"] },
+    { level: "Advanced", title: "Offline-first app for farmers", text: "Record deliveries with no internet and sync them automatically when a connection returns.", skills: ["Mobile", "Sync", "Databases"] },
+    { level: "Advanced", title: "Marketplace with payments", text: "Sellers list products and buyers pay online. Build it with a payment provider's test mode first, never real money.", skills: ["Full-stack", "Payments API", "Security"] },
+    { level: "Advanced", title: "Contribute to open source", text: "Fix a bug or improve the documentation in a public project. Real teams will review your work.", skills: ["Git", "Collaboration"] },
+  ],
+  stories: [
+    { title: "M-Pesa, Kenya", text: "Launched in Kenya in 2007 as a way to send money by mobile phone. It grew into a system used across several countries and showed that software built for local needs can change daily life." },
+    { title: "Ushahidi, Kenya", text: "Volunteer developers and bloggers built a simple website to map reports of violence after Kenya's disputed 2007 election. The name means 'testimony' in Swahili. The software was later shared as open source and used by people in many countries." },
+    { title: "Paystack and Flutterwave, Nigeria", text: "Startups founded in Nigeria in the mid-2010s to make online payments work for African businesses. Paystack was later acquired by Stripe in 2020." },
+    { title: "Andela, Nigeria", text: "Founded in 2014 with a mission to train African software developers and connect them with companies around the world." },
+  ],
+  closing: {
+    title: "Getting stuck is normal",
+    text: "Every developer, including the ones above, spends much of their time confused and searching for answers. That is not a sign you are bad at this. It is the job. Start small, build something that works, then build the next thing.",
+  },
+  resources: [
+    { name: "freeCodeCamp", url: "https://www.freecodecamp.org", note: "Free lessons and projects, from your first web page to advanced topics." },
+    { name: "MDN Web Docs", url: "https://developer.mozilla.org", note: "The standard reference for HTML, CSS and JavaScript." },
+    { name: "CS50", url: "https://cs50.harvard.edu/x", note: "Harvard's well-known introduction to computer science." },
+    { name: "The Odin Project", url: "https://www.theodinproject.com", note: "A project-based path to becoming a web developer." },
+    { name: "Android Developers", url: "https://developer.android.com", note: "Official training for building Android apps." },
+    { name: "GitHub", url: "https://github.com", note: "Where developers share code. Create an account and start your public portfolio." },
+  ],
+};

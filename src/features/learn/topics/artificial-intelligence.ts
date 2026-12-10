@@ -1,0 +1,85 @@
+import type { Topic } from "../types";
+
+export const artificialIntelligence: Topic = {
+  slug: "artificial-intelligence",
+  title: "Artificial Intelligence",
+  icon: "✳",
+  summary:
+    "Software that learns from examples to recognise, predict and create. Learn what AI really is, and how Africans are shaping it.",
+  whatIs: [
+    "Artificial intelligence (AI) is software that performs tasks that normally need human judgment, such as recognising speech, translating languages, spotting a disease on a leaf or writing text.",
+    "Most modern AI uses machine learning. Instead of writing rules by hand, developers show a program many examples and it learns the patterns. A spam filter learns what spam looks like from thousands of labelled messages. Generative AI, the kind behind chat assistants and image tools, learns patterns from huge amounts of text or images and then produces new content.",
+  ],
+  analogy:
+    "Teaching a child to recognise a mango: you do not list rules about colour and shape. You show many mangoes and other fruit until the child can tell the difference. Machine learning works in a similar way, with data as the examples.",
+  terms: [
+    { term: "Machine learning", meaning: "Programs that learn patterns from data instead of following rules written by hand." },
+    { term: "Deep learning", meaning: "Machine learning using neural networks with many layers. It powers modern image, speech and language tools." },
+    { term: "Model", meaning: "The trained result of machine learning: the thing you give an input and get a prediction from." },
+    { term: "Training data", meaning: "The examples a model learns from. Its quality decides how good the model can be." },
+    { term: "Generative AI", meaning: "Models that create new text, images, audio or code, rather than only labelling things." },
+    { term: "Prompt", meaning: "The instruction or question you give to a generative AI model." },
+    { term: "Bias", meaning: "Unfair or wrong results for some groups, usually because the training data left them out or misrepresented them." },
+  ],
+  history: [
+    { year: "1950", title: "Can machines think?", text: "Alan Turing published 'Computing Machinery and Intelligence' and proposed what became known as the Turing test, a way to judge whether a machine can imitate human conversation." },
+    { year: "1956", title: "AI gets its name", text: "A summer workshop at Dartmouth College, organised by John McCarthy and colleagues, brought together researchers who adopted the term 'artificial intelligence'." },
+    { year: "1958", title: "The perceptron", text: "Frank Rosenblatt built an early neural network that could learn to classify simple patterns, planting the seed for deep learning." },
+    { year: "1970s to 1980s", title: "The AI winters", text: "Promises outran results, and funding dried up more than once. Rule-based 'expert systems' rose in the 1980s and faded. The lesson: progress is real, but hype comes and goes." },
+    { year: "1997", title: "Deep Blue beats the chess champion", text: "IBM's Deep Blue defeated world champion Garry Kasparov, showing that machines could beat humans at a task long seen as a sign of intelligence." },
+    { year: "2012", title: "Deep learning takes off", text: "A neural network called AlexNet won the ImageNet image recognition contest by a wide margin, using powerful graphics chips. Deep learning became the dominant approach." },
+    { year: "2016", title: "AlphaGo beats a Go champion", text: "DeepMind's AlphaGo defeated Lee Sedol at Go, a game far more complex than chess." },
+    { year: "2017", title: "Transformers, and the Indaba", text: "Researchers published the Transformer design in 'Attention Is All You Need', the foundation of today's language models. The same year, the first Deep Learning Indaba was held in South Africa, a gathering to strengthen African machine learning." },
+    { year: "2022", title: "Generative AI reaches everyone", text: "ChatGPT's public release in November 2022 put conversational AI in front of millions of people almost overnight." },
+    { year: "Today", title: "AI in everyday tools", text: "AI helps with writing, coding, translation and analysis. It also makes confident mistakes, so people still need to check its work." },
+  ],
+  build: [
+    { title: "Chatbots and assistants", text: "Answer customer questions, guide students or help people fill in forms, around the clock." },
+    { title: "Image recognition", text: "Spot plant diseases from a phone photo, count items on a shelf or read text from a document." },
+    { title: "Language tools", text: "Translation, speech-to-text and voice assistants for African languages that big tech serves poorly." },
+    { title: "Recommendations", text: "Suggest products, lessons, music or jobs a person is likely to want." },
+    { title: "Forecasting", text: "Predict demand, prices, rainfall or crop yields so people can plan ahead." },
+    { title: "Fraud detection", text: "Flag unusual transactions in payment systems before money is lost." },
+    { title: "Document processing", text: "Read receipts, forms and IDs and turn them into clean data." },
+    { title: "Smart automation", text: "Sort emails, summarise reports and handle repetitive office tasks." },
+  ],
+  careers: [
+    { title: "Data analyst", does: "Turns raw data into clear charts and answers that help organisations decide.", skills: ["SQL", "Excel", "Python", "Visualisation"] },
+    { title: "Data scientist", does: "Finds patterns in data and builds models that predict or explain what will happen.", skills: ["Python", "Statistics", "Machine learning"] },
+    { title: "Machine learning engineer", does: "Takes models from experiments to reliable products that real users depend on.", skills: ["Python", "Deployment", "Software engineering"] },
+    { title: "AI application developer", does: "Builds products on top of existing AI models, such as assistants, search and automation tools.", skills: ["APIs", "Prompting", "Full-stack"] },
+    { title: "Data engineer", does: "Builds the pipelines that collect, clean and deliver the data that AI depends on.", skills: ["SQL", "Python", "Databases", "Cloud"] },
+    { title: "AI researcher", does: "Studies how to make models better, fairer and more efficient, often in universities or labs.", skills: ["Mathematics", "Research", "Python"] },
+    { title: "AI product manager", does: "Decides which problems AI should solve and works with developers and users to ship them.", skills: ["Communication", "Product sense", "Data literacy"] },
+    { title: "AI ethics and policy", does: "Studies how AI affects people and helps set rules and good practice.", skills: ["Policy", "Research", "Critical thinking"] },
+  ],
+  careerNote:
+    "Tools in this field change quickly, so strong fundamentals last longer than any one tool: programming (usually Python), basic statistics and the habit of asking where data came from. Pay and demand vary a lot by country and role, so check current local figures.",
+  projects: [
+    { level: "Beginner", title: "Chart public data", text: "Download an open dataset about your country, such as population or prices, and draw clear charts that tell a story.", skills: ["Python", "pandas", "Charts"] },
+    { level: "Beginner", title: "Price predictor", text: "Predict a number, like the price of a house, from a small spreadsheet of past examples.", skills: ["Python", "Regression"] },
+    { level: "Beginner", title: "Review sentiment checker", text: "Tell whether a short review is positive or negative using a ready-made tool, then see where it gets things wrong.", skills: ["Python", "Text"] },
+    { level: "Intermediate", title: "SMS spam filter", text: "Train a model to separate spam from real messages and measure how often it is right.", skills: ["Machine learning", "Text"] },
+    { level: "Intermediate", title: "Plant leaf classifier", text: "Train a model to recognise healthy and diseased leaves from photos, using a public dataset.", skills: ["Deep learning", "Images"] },
+    { level: "Intermediate", title: "FAQ chatbot", text: "Build a chatbot that answers questions about a school or business using a hosted AI model.", skills: ["APIs", "Prompting", "Web"] },
+    { level: "Advanced", title: "A tool for a local language", text: "Work with speakers to gather text or recordings, with their consent, and build a translation or speech tool.", skills: ["NLP", "Data collection", "Ethics"] },
+    { level: "Advanced", title: "Demand forecasting", text: "Predict what a small shop or farm will sell next week from its past sales and the weather.", skills: ["Time series", "Python", "Data engineering"] },
+    { level: "Advanced", title: "Test an AI model for bias", text: "Check whether a model works worse for some accents, languages or groups, and publish what you find.", skills: ["Evaluation", "Statistics", "Ethics"] },
+  ],
+  stories: [
+    { title: "Deep Learning Indaba", text: "A yearly gathering first held in South Africa in 2017 to strengthen African machine learning, so that Africans are not only users of AI but people who shape it." },
+    { title: "Masakhane", text: "A grassroots community of African researchers building language technology, like translation, for African languages. Its name is isiZulu for 'we build together', and anyone can contribute." },
+    { title: "Why local data matters", text: "AI trained mostly on data from other parts of the world can work badly for African accents, languages, faces and farms. Developers who understand and collect local data are exactly who the field needs." },
+  ],
+  closing: {
+    title: "Use AI carefully",
+    text: "AI makes confident mistakes and can repeat the bias in its data. Never trust it blindly with decisions about money, health or people's lives, and protect any personal data you collect. Being the person who checks AI's work is a valuable skill.",
+  },
+  resources: [
+    { name: "Kaggle Learn", url: "https://www.kaggle.com/learn", note: "Short, hands-on courses in Python, data analysis and machine learning." },
+    { name: "fast.ai", url: "https://course.fast.ai", note: "A practical deep learning course that starts with building things." },
+    { name: "Google Machine Learning Crash Course", url: "https://developers.google.com/machine-learning/crash-course", note: "A clear introduction to machine learning ideas." },
+    { name: "Python tutorial", url: "https://docs.python.org/3/tutorial", note: "The official guide to the language most AI work uses." },
+    { name: "Hugging Face Learn", url: "https://huggingface.co/learn", note: "Courses on working with modern AI models." },
+  ],
+};
